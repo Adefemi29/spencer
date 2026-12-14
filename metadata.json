@@ -1,0 +1,6 @@
+{
+  "name": "Montage",
+  "description": "Turn your images and script into a narrated video with AI voiceover, smooth camera motion, timed captions, and one-click video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
